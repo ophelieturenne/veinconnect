@@ -1,6 +1,5 @@
 class ApplicationController < ActionController::Base
- # Only require login for non-Devise controllers
-  before_action :authenticate_user!, unless: :devise_controller?
+before_action :authenticate_user!, unless: :devise_controller?
   before_action :configure_permitted_parameters, if: :devise_controller?
 
   protected
